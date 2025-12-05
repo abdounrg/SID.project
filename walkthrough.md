@@ -1,7 +1,4 @@
-# P2P Chat System Walkthrough
 
-## Overview
-This document details the verification process for the Java-based P2P Chat System.
 
 ## Verification Steps
 

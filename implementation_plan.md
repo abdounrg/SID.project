@@ -1,7 +1,3 @@
-# P2P Chat System Implementation Plan
-
-## Goal
-Create a lightweight distributed chat system where each user is an autonomous node in a P2P network, based on the provided project requirements.
 
 ## User Review Required
 - **Language**: **Java**
